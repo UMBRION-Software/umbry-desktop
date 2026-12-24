@@ -1,41 +1,33 @@
-# Umbry Desktop Companion v0.3.4 Alpha · RC2
+# Umbry Desktop Companion v0.3.5 Alpha
 
-**© 2026 UMBRION.** Бесплатно для дома и работы, включая коммерческие организации. Разрешены скриншоты, видео и стримы с монетизацией. Для перепубликации программы или отдельного использования её графики в других продуктах нужно разрешение. До первого запуска прочитайте [условия использования](TERMS.ru.txt). Первый запуск означает их принятие.
+Windows x64 · English / Русский · © 2026 UMBRION
 
-Восемь питомцев для рабочего стола Windows x64. Веспер рассыпает искры хвостом, Висп собирает звёзды, а Мори спит вниз головой. На экране живёт один питомец. Сменить его можно в любой момент.
+![Eight desktop companions • Восемь питомцев](media/companions.gif)
 
-![Восемь питомцев Umbry в движении](media/companions.gif)
+## English
 
-## Первый запуск
+Meet Umbry, a little cosmic dragon, and seven friends. Vesper scatters sparks with a flick of his tail, Wisp spins stars, and Mori sleeps upside down. Choose one companion at a time.
 
-1. На странице выпуска в разделе **Assets** выберите **Umbry-Desktop-v0.3.4-Alpha-RC2-Windows-x64.zip**. Архивы GitHub с пометкой Source code содержат только материалы этой страницы.
-2. Закройте предыдущую версию через меню питомца. Распакуйте ZIP целиком и запустите **Umbry.exe**. Установка не нужна. Интерфейс на русском, цифровой подписи у EXE нет.
-3. Найдите дракончика внизу справа. Щёлкните по нему левой кнопкой для приветствия или перетащите его мышью. Правая кнопка открывает выбор питомца, размера и действий. Там же можно остановить прогулки, включить паузу и выйти.
+1. Read the [free-use terms](TERMS.en.txt) before running Umbry. First launch means acceptance. Home and workplace use are free, including in commercial organizations. Monetized videos and streams are welcome. Redistribution and separate use of the artwork in other products require permission.
+2. In **Releases → Assets**, choose **Umbry-Desktop-v0.3.5-Alpha-Windows-x64.zip**. Compare its SHA-256 with SHA256SUMS.txt. GitHub's automatic source archives contain documentation and media only.
+3. Exit the previous version, extract the entire ZIP and run **Umbry.exe**. This portable Alpha is unsigned. The dragon appears near the bottom right. Click to say hello, drag to move or right-click for companions, actions, size, pause and exit.
+4. Right-click → **Language / Язык**. At startup, Windows mode selects Russian for a Russian display language and English otherwise. Choose **English** or **Русский** to override it. Reopen the menu to see your choice. Return to **Use Windows language** at any time.
 
-## Реакция на чаты
+**Optional chat reactions.** Under **Chat reactions**, select a window to greet you on focus and jump when the visible conversation title changes. For custom layouts, use **Select chat title area…** and select only the title within 15 seconds. Avoid messages and buttons. Identical titles can be missed and a rename can trigger a jump. Umbry lists window titles and compares title pixels locally without OCR, saving screenshots or sending data. Chat selections reset on exit.
 
-Откройте беседу. Нажмите правой кнопкой на питомце и выберите **Реакция на чаты**. Отметьте нужное окно. При возвращении в окно питомец приветствует вас. Когда на экране появляется другое название беседы и остаётся видимым примерно полсекунды, питомец прыгает. Повторный щелчок по тому же чату сам по себе реакции не вызывает.
+Umbry the dragon was created with AI assistance in ChatGPT. The icon uses the first animation frame. See README.txt in the ZIP for details and Go-LICENSE.txt for Go licensing. Report bugs via Issues without private data.
 
-В настольном ChatGPT при стандартной разметке Umbry ищет название автоматически. Для другого приложения или нестандартного масштаба выберите **Указать область названия чата…**. За 15 секунд выделите мышью прямоугольник вокруг названия с запасом по ширине. Не включайте аватар, статус, сообщения и счётчики. При смене разметки повторите настройку.
+## Русский
 
-**Ограничения Alpha.** Umbry сравнивает вид названия в активном окне. Два одинаковых названия могут выглядеть для него одинаково. Переименование или изменение оформления может вызвать прыжок. При перезапуске выбор окон и питомца сбрасывается.
+У космического дракончика Umbry семь друзей. Веспер рассыпает искры хвостом, Висп кружит звёзды, а Мори спит вниз головой. На рабочем столе живёт один питомец на выбор.
 
-**Конфиденциальность.** Для списка окон используются их заголовки. Когда реакция включена, Umbry локально сравнивает изображение верхней полосы или выбранной области. Программа не распознаёт текст, не записывает снимки на диск и не отправляет их в сеть. Расширение браузера не требуется.
+1. Прочитайте [условия бесплатного использования](TERMS.ru.txt). Первый запуск означает согласие с ними. Дома и на работе, в том числе в коммерческих организациях, пользоваться программой можно бесплатно. Разрешены видео и стримы с монетизацией. Для распространения программы и отдельного использования графики в других продуктах нужно разрешение.
+2. В **Releases → Assets** выберите **Umbry-Desktop-v0.3.5-Alpha-Windows-x64.zip**. Сверьте SHA-256 с SHA256SUMS.txt. Автоматические архивы GitHub с пометкой Source code содержат только материалы страницы.
+3. Закройте предыдущую версию, распакуйте архив целиком и запустите **Umbry.exe**. Установка не нужна. У этой альфа-версии нет цифровой подписи. Дракон появится внизу справа. Щёлкните для приветствия, перетащите мышью или нажмите правую кнопку для выбора питомца, действий, размера, паузы и выхода.
+4. Правая кнопка → **Language / Язык**. При запуске на русскоязычной Windows меню будет русским, на остальных языках — английским. Выберите **Русский** или **English** и снова откройте меню. Вернуть автоматический выбор можно через **Как в Windows**.
 
-## Проверка загрузки
+**Реакция на чаты** включается по желанию. Отметьте окно в меню «Реакция на чаты». Питомец приветствует при переходе в окно и прыгает после смены видимого названия чата. При другой разметке нажмите «Указать область названия чата…» и за 15 секунд выделите только заголовок без сообщений и кнопок. Одинаковые названия могут быть неразличимы, а переименование может вызвать прыжок. Umbry показывает заголовки окон и локально сравнивает пиксели названия без распознавания текста, сохранения снимков и отправки данных. При выходе список выбранных окон сбрасывается.
 
-Сравните результат команды PowerShell в папке загрузки с SHA256SUMS.txt из того же выпуска.
+Дракон создан с помощью ИИ в ChatGPT. Значок взят из первого кадра анимации. Подробная инструкция в архиве — README.txt, лицензия компонентов Go — Go-LICENSE.txt. Об ошибках пишите в Issues без личных данных.
 
-~~~powershell
-Get-FileHash .\Umbry-Desktop-v0.3.4-Alpha-RC2-Windows-x64.zip -Algorithm SHA256
-~~~
-
-SHA-256 архива
-
-    453F9CEBF151CE652582B2DF65D636A580C4FB48EE3F3C0EE7904B02014F37A9
-
-## О проекте
-
-Дракон Umbry создан с помощью ИИ в ChatGPT. Значок приложения собран из первого кадра его анимации. Исходный код приложения закрыт. Условия для компонентов Go приведены в Go-LICENSE.txt внутри архива.
-
-Об ошибке можно сообщить через Issues. Перед отправкой скриншота скройте имена, названия бесед и переписку.
+**Saved preference / Файл настройки** — %APPDATA%\UMBRION\Umbry\language.txt

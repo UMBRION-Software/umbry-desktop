@@ -1,0 +1,49 @@
+﻿UMBRY DESKTOP COMPANION v0.3.5 ALPHA FOR WINDOWS x64
+Terms of Free Use • 24 December 2026
+
+Rights holder (Licensor) — UMBRION.
+UMBRION is the pseudonym of the individual granting this license
+to the extent of the rights held by that individual.
+© 2026 UMBRION
+
+For general licensing questions, use Issues in the official Umbry Desktop
+Companion repository on GitHub. Issues are public. Do not include personal
+data or confidential information.
+
+1. Acceptance
+Read these terms before running the program for the first time. By first
+running Umbry after reading these terms, you accept them. If you disagree,
+do not run the program and delete your downloaded copies.
+
+2. Free license
+The Licensor grants you a non-exclusive, royalty-free license to use
+Umbry Desktop Companion v0.3.5 Alpha for Windows x64 worldwide for the
+entire duration of the exclusive rights in the program.
+You may download, install, store, run and make backup copies of the program
+on any number of computers you are lawfully entitled to use. This includes
+use at home, at work and in organizations, including commercial ones.
+All eight companions in this version are available without a subscription
+or donation.
+
+3. Showing the program
+You may create and publish screenshots, videos and live streams of Umbry
+in use, including monetized content. You may share a link to the official
+release page. Do not present your materials as official or claim endorsement
+by UMBRION without permission.
+
+4. Scope of permission
+This license does not authorize selling the program, hosting copies for
+download, bundling it with other products, sublicensing it, distributing
+modified builds or separately using the artwork, animations or icon in
+other products. These uses require separate permission.
+Source code is not provided. Third-party components are governed by their
+own licenses. See Go-LICENSE.txt for the terms covering Go components.
+Nothing here limits rights that applicable law does not allow a contract
+to exclude.
+
+5. Alpha release
+This version may contain errors. Compatibility with every configuration,
+updates and individual support are not guaranteed. Mandatory warranties
+and liability under applicable law remain in effect. These terms apply
+only to the version identified above. Voluntary contributions do not pay
+for future versions or create an obligation to release them.

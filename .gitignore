@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/media/
+!/media/companions.gif
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug.md
+!/TERMS.ru.txt
+!/.gitattributes
